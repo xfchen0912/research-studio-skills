@@ -1,0 +1,25 @@
+id: exploration
+page:
+  width_mm: 180
+font:
+  family: Arial
+  ink: "#000000"
+  panel_letter_pt: 8
+  panel_letter_weight: bold
+  panel_title_pt: 7
+  axis_label_pt: 7
+  tick_pt: 6
+  legend_pt: 6
+  annotation_pt: 5.5
+axes:
+  linewidth_pt: 0.6
+  tick_length_pt: 2.5
+  tick_direction: out
+  grid: false
+  legend_frame: false
+export:
+  formats: [pdf, png]
+  dpi: 300
+  pdf_fonttype: 42
+  ps_fonttype: 42
+  tight: true

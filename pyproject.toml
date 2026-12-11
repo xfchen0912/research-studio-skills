@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-studio-skills"
+version = "0.1.0.dev0"
+description = "Project checks for scientific manuscript and figure workflows"
+requires-python = ">=3.9"
+dependencies = ["PyYAML>=6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

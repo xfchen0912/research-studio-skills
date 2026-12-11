@@ -1,0 +1,20 @@
+schema_version: 1
+project: synthetic-demo
+figures:
+  - id: Fig1
+    profile: nm-pub-v1
+    panels: [a, b, c]
+  - id: Fig2
+    profile: exploration
+    panels: [a]
+manuscript:
+  callouts:
+    - section: Introduction
+      figure: Fig1
+      panels: [a, b]
+    - section: Results
+      figure: Fig1
+      panels: [c]
+    - section: Results
+      figure: Fig2
+      panels: [a]

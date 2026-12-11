@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figure Studio"
+  short_description: "Plan and inspect print-scale scientific figures"
+  default_prompt: "Use $figure-studio to plan a multi-panel scientific figure and check its final print layout."

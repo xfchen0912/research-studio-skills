@@ -1,0 +1,36 @@
+id: nm-pub-v1
+page:
+  width_mm: 180
+  max_height_mm: 247
+  max_height_fullpage_mm: 266
+  margin_mm: 2
+  column_gap_mm: 5.5
+  row_gap_mm: 6.5
+font:
+  family: Arial
+  ink: "#000000"
+  panel_letter_pt: 9
+  panel_letter_weight: bold
+  axis_label_pt: 6
+  subpanel_label_pt: 6
+  group_header_pt: 6
+  group_header_weight: bold
+  tick_pt: 5.5
+  legend_pt: 5.5
+  annotation_pt: 5.5
+  dense_min_pt: 5
+axes:
+  linewidth_pt: 0.5
+  frame_linewidth_pt: 0.4
+  reference_linewidth_pt: 0.45
+  tick_length_pt: 2
+  tick_direction: out
+  grid: false
+  legend_frame: false
+  swatch_linewidth_pt: 0.25
+export:
+  formats: [pdf, png]
+  dpi: 300
+  pdf_fonttype: 42
+  ps_fonttype: 42
+  tight: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manuscript Studio"
+  short_description: "Review and maintain scientific Word manuscripts"
+  default_prompt: "Use $manuscript-studio to review a manuscript against my reference draft and list prioritized fixes."
