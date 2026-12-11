@@ -14,6 +14,6 @@ Follow the language of the request for comments. Keep manuscript text in its exi
 - **Build**. Inventory text sources, references, template, images and supplement destinations. Confirm that all unique sections of a live draft survive a rebuild before promoting staged output.
 - **Audit**. Validate the requested deliverables and list issues by severity. Distinguish confirmed defects, intentional draft placeholders and checks that still need evidence.
 
-For Word, references, equations, tables or end matter, use [production checks](references/production.md). For a cross-figure audit, match each figure and panel to the current artwork, legend and manuscript callout. Report mismatches before renumbering.
+For Word, references, equations, tables or end matter, use [production checks](references/production.md). For Word–Markdown divergence and Zotero refresh verification, use [synchronization checks](references/synchronization.md). For a cross-figure audit, match each figure and panel to the current artwork, legend and manuscript callout. Report mismatches before renumbering.
 
 Keep the final directory limited to requested deliverables. Report material assumptions, changed sections, verification performed and unresolved items. A structural field count and an actual Zotero refresh are separate observations.

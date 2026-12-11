@@ -20,3 +20,7 @@
 - `$manuscript-studio 对照我的参考稿，先列出图表引用、行内公式和补表对应关系的问题。`
 - `$figure-studio 用 nm-pub-v1 规划一张 180 mm 宽的整图，给出各 panel 的毫米坐标和共享图例位置。`
 - `$figure-studio 和 $manuscript-studio 核对整图、图注与 Results 的 panel 对应关系，列出缺失和错引。`
+
+## Word 与 Markdown 检查
+
+现可通过 `research_studio.manuscript.docx_audit` 只读检查 Word 的 Zotero 域、待确认占位与上标，并使用 Pandoc 比较按顺序提供的 Markdown 章节。详见英文 README 的命令和检查边界。实际 Zotero Refresh 与逐页排版检查仍需桌面环境。
